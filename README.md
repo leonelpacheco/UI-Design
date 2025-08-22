@@ -1,4 +1,4 @@
-# 📱 App de Notas - UI Design
+# 📱 App calcular precio de venta - UI Design
 
 Diseño de aplicación móvil realizado en **Figma**, pensado para mostrar una interfaz moderna y simple usando **principios de Material Design**.  
 
